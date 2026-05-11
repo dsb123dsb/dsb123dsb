@@ -1,37 +1,56 @@
-<!-- 全局居中对齐 + 统一字体风格 -->
-<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+<p align="center">
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coder" height="150" />
+</p>
 
-  （替换成你的图片链接，建议1:1比例） -->
-   src="https://picsum.photos/200/200" alt="Profile Illustration" width="180" style="border-radius: 50%; margin-bottom: 16px;"/>
+<h1 align="center">Hey 👋 What's Up?</h1>
 
-  （和截图保持一致） -->
-   style="margin: 8px 0; font-size: 24px;">Hey 👋 What's Up?  : 8px 0 24px; color: #666; font-size: 16px;">Welcome to my GitHub profile! | zhouyh</p>
+<p align="center">
+  <a href="https://github.com/dsb123dsb">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=6EC1E4&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+profile!;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-   分割线 -->
-   50%; margin: 24px auto; border: 0; border-top: 1px solid #eee;">
+---
 
-   技术栈模块（和截图一致的图标风格，包含TS/JS/React/Go等） -->
-  margin: 16px 0; font-size: 18px; color: #333;">🛠️ Tech Stack</h3>
-  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 24px;">
-    ="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-    img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-     src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-    ://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-     src="https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=black" alt="Unity">
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-    ://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  >
+<h3 align="center">🛠️ Tech Stack</h3>
 
-  线 -->
-   style="width: 50%; margin: 24px auto; border: 0; border-top: 1px solid #eee;">
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,nodejs,rust,go,python,react,unity&perline=12" alt="Tech Stack" />
+  </a>
+</p>
 
-  卡片模块（和截图风格一致，深色主题+核心数据） -->
-  <h3 style="margin: 16px 0; font-size: 18px; color: #333;">📊 My Stats
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 24px;">
-    （显示提交、星星、关注者等） -->
-    ://github-readme-stats.vercel.app/api?username=dsb123dsb&show_icons=true&theme=dark&count_private=true&hide_border=true&icon_color=61DAFB&title_color=61DAFB" alt="GitHub Stats" width="400">
-    
-    显示常用编程语言占比） -->
-    ="https://github-readme-stats.vercel.app/api/top-langs/?username=dsb123dsb&theme=dark&hide_border=true&layout=compact&title_color=61DAFB" alt="Top Languages" width="300">
-  >
+---
+
+<h3 align="center">📊 My Stats</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dsb123dsb/dsb123dsb/output/metrics.svg" alt="GitHub Metrics" width="48%" />
+  <img src="https://raw.githubusercontent.com/dsb123dsb/dsb123dsb/output/metrics-languages.svg" alt="Top Languages" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dsb123dsb&theme=tokyonight&hide_border=true&background=0d1117&stroke=6EC1E4&ring=6EC1E4&fire=FF6B6B&currStreakLabel=6EC1E4" height="170" />
+</p>
+
+---
+
+<h3 align="center">🐍 My Activities</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dsb123dsb/dsb123dsb/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+</p>
+
+---
+
+<h3 align="center">📈 Contribution Graph</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dsb123dsb&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=6EC1E4&line=6EC1E4&point=ffffff&area=true" alt="activity graph" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dsb123dsb&label=Profile%20Views&color=6EC1E4&style=flat-square" alt="profile views" />
+</p>
